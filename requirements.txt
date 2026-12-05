@@ -1,0 +1,13 @@
+# Python 3.10+ (the local project environment uses Python 3.12).
+# Compatible dependency ranges for the CPU-based OpenCV/Streamlit application.
+numpy>=1.26,<2.3
+opencv-python>=4.10,<5
+Pillow>=10,<14
+streamlit>=1.53,<2
+# 0.10+ currently fails during import unless its v2 file-backed assets are
+# declared in the host app's pyproject.toml; use the tested v1 API for this app.
+streamlit-drawable-canvas>=0.9.3,<0.10
+matplotlib>=3.8,<4
+scikit-image>=0.23,<1
+pandas>=2.2,<4
+python-pptx>=1.0,<2

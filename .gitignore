@@ -1,0 +1,8 @@
+.venv/
+.venv-lama/
+__pycache__/
+*.py[cod]
+models/lama/*
+!models/lama/.gitkeep
+results/*
+!results/.gitkeep

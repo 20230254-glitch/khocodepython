@@ -1,0 +1,3 @@
+# Optional LaMa runtime (Python 3.10+). Install into the separate .venv-lama;
+# IOPaint 1.6.0 pins Pillow 9.5 and has a substantially larger dependency set.
+iopaint==1.6.0
